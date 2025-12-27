@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="BouncyBall/BouncyBall.vcxproj" Id="5cd72e07-5a3e-42a7-a2d7-04840bae57b0" />
+</Solution>
